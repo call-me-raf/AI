@@ -1,0 +1,47 @@
+# Backend
+backend/AIAgentPlatform.API/bin/
+backend/AIAgentPlatform.API/obj/
+backend/AIAgentPlatform.API/appsettings.Development.json
+backend/AIAgentPlatform.API/.vs/
+*.user
+*.suo
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Docker
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Misc
+.dotnet/
+dotnet-install.sh
